@@ -1,0 +1,10 @@
+name: ara3230
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Glassblowing Project Planner — plans how much glass batch a glassblowing project needs, with waste allowance and cost (ARA 3230, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3230:
+    main: src/main.cr
